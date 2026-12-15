@@ -49,7 +49,7 @@ The objective was  to understand sales trends, identify the best performing prod
 - Some records were removed during cleaning because of missing or unverified values.
 
 ## Project Files
-- [Excel Workbook](Cowrywise_Final_Project_Retail_Sales_new.xlsx)
+- Cowrywise_Final_Project_Retail_Sales_new.xlsx)
 - [Dashboard Screenshot](dashboard.png)
 
 ## Author
